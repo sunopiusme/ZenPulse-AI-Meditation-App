@@ -1,21 +1,32 @@
 {
   "name": "zenpulse",
   "version": "1.0.0",
-  "main": "index.ts",
+  "main": "expo-router/entry",
   "scripts": {
     "start": "expo start",
-    "android": "expo start --android",
-    "ios": "expo start --ios",
-    "web": "expo start --web"
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "lint": "eslint app src",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "expo": "~55.0.7",
+    "expo-glass-effect": "~55.0.8",
+    "expo-linear-gradient": "~55.0.9",
+    "expo-router": "~55.0.6",
     "expo-status-bar": "~55.0.4",
+    "expo-system-ui": "~55.0.10",
     "react": "19.2.0",
-    "react-native": "0.83.2"
+    "react-dom": "19.2.0",
+    "react-native": "0.83.2",
+    "react-native-safe-area-context": "~5.6.2",
+    "react-native-web": "^0.21.0"
   },
   "devDependencies": {
     "@types/react": "~19.2.2",
+    "eslint": "^9.39.4",
+    "eslint-config-expo": "^55.0.0",
     "typescript": "~5.9.2"
   },
   "private": true
